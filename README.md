@@ -1,2 +1,1 @@
-# Holla
-First Lesson repo on github
+Hi, I am just beginning my journey in coding as I have a plan to change my career in web development. I am deeply passionate bout IT,web design, and all things of tech. I am excited to explore,learn, and grow my skills in AI, new technologies , and everything in between.  
